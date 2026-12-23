@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+*.bak*
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# private settings and tokens
+settings.json
+*token*.txt
